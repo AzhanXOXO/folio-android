@@ -1,0 +1,22 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace = 'pk.azhanmasood.folio'
+    compileSdk = 37
+
+    defaultConfig {
+        applicationId = 'pk.azhanmasood.folio'
+        minSdk = 29
+        targetSdk = 37
+        versionCode = 1
+        versionName = '1.0'
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix = '.debug'
+        }
+    }
+}
